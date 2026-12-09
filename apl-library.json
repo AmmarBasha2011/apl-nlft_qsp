@@ -1,20 +1,20 @@
 {
-  "name": "nlft_qsp",
-  "package": "nlft-qsp",
-  "version": "1.0.0",
-  "title": "مكتبة nlft_qsp — مكتبة nlft_qsp للغة APL للغة APL",
-  "description": "مكتبة nlft_qsp للغة APL. كلمات عربية للغة APL تلف حزمة nlft_qsp.",
-  "entry": "nlft_qsp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nlft-qsp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nlft_qsp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nlft_qsp"
+ "name": "nlft_qsp",
+ "package": "nlft-qsp",
+ "version": "1.0.0",
+ "title": "مكتبة nlft_qsp للغة APL",
+ "description": "مكتبة nlft_qsp للغة APL. كلمات عربية للغة APL تلف حزمة nlft_qsp.",
+ "entry": "nlft_qsp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nlft-qsp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nlft_qsp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nlft_qsp"
 }
