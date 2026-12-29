@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة nlft_qsp للغة APL
 
 مكتبة nlft_qsp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nlft_qsp`.
